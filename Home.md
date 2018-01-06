@@ -13,7 +13,7 @@ Welcome to the planning_suturo_1718 wiki!
 
 * Nun wird in der Repl (dort wo cl-user steht) ein , (also das Komma auf der Tastertur) eingegeben.
 
-* Darauf folgt s-b-l mit enter und nun muss planning_main_programm mit enter bestätigt werden.
+* Darauf folgt r-l-s mit enter und nun muss planning_main_programm mit enter bestätigt werden.
 
 * Zum Schluss wird noch in dem cl-user Fenster (planning-main-programm::main) eingegeben und mit enter bestätigt die Klammern gehören auch dazu.
 
