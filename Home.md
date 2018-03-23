@@ -1,8 +1,13 @@
 Welcome to the planning_suturo_1718 wiki!
 
+### Verzeichnis
+* **common** in Common befinden sich Pakete die nicht von Planning_Suturo geschrieben wurde, aber benutzt werden.
+* **planning_files** hier befinden sich einige Files die eventuell gebraucht werden.
+* **planning_programm** hier befinden sich die Pakete für das Planning_Suturo Programm.
+
 ### Installation
 
-* Hat man erfolgreich mit catkin build seine Arbeitsumgebung vollständig bauen können, muss man CRAM installieren [klick mich](http://cram-system.org/installation).
+* Hat man erfolgreich mit catkin build seine Arbeitsumgebung bauen können, muss man CRAM installieren [klick mich](http://cram-system.org/installation).
 
 * Nun wird die Entwicklungsumgebung installiert mit: sudo apt-get install emacs. Achtung: Bei der Verwendung von Ubuntu 14.04 muss der neueste Lisp 'compiler' noch hinzugefügt werden [klick mich](https://sourceforge.net/projects/sbcl/files/sbcl/1.3.1/) (meistens x86-64 Version). Diese Datei entpacken und im Terminal (im richtigen Ordner) den Befehl: sh install.sh eingeben.
 
@@ -17,26 +22,5 @@ Welcome to the planning_suturo_1718 wiki!
 
 * Zum Schluss wird noch in dem cl-user Fenster (planning-main-programm::main) eingegeben und mit enter bestätigt die Klammern gehören auch dazu.
 
-### Verzeichniss
 
-
-Planning_main_programm:
-* main ()
-
-Planning_vision:
-* call-vision-point()
-* call-vision-pose()
-* check-points-is-equal(msg-one msg-two delta)
-* askFor()
-
-Planning_knowledge:
-* ask-knowledge(point-center-of-object)
-
-Planning_motion:
-* call-Motion-Move-Arm()
-* call-Motion-Move-To-Point(point-center-of-object)
-
-Planning_move:
-* move-Base-To-Point(x y z w)
-* find-Object (x z)
 
